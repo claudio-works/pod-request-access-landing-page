@@ -1,0 +1,153 @@
+/* ======================
+   MODULAR DEBUG 
+   ====================== */
+
+/* GLOBAL DEBUG - Uncomment to see all element boundaries */
+/*
+* {
+  outline: 1px solid red !important;
+}
+*/
+
+/* BODY DEBUG */
+/*
+body {
+  background: #ff69b4 !important;
+  margin: 0;
+  padding: 10px;
+}
+*/
+
+/* NAV DEBUG */
+
+nav {
+  background: #00ffff !important;
+  padding: 10px;
+  border: 3px solid #0000ff;
+}
+
+nav img {
+  border: 2px solid #ff0000;
+  max-width: 50px;
+}
+
+.logo-text {
+  background: rgba(255, 255, 0, 0.7) !important;
+  padding: 2px;
+  border: 1px solid #000;
+}
+
+/* MAIN CONTAINER DEBUG */
+/*
+main {
+  background: #ffff00 !important;
+  padding: 10px;
+  border: 3px solid #ff0000;
+}
+*/
+
+/* HERO SECTION DEBUG */
+/*
+.hero-section {
+  background: #90ee90 !important;
+  padding: 10px;
+  border: 3px solid #008000;
+}
+
+.content {
+  background: #ffa500 !important;
+  padding: 10px;
+  border: 2px solid #ff4500;
+}
+
+.hero-image {
+  background: #dda0dd !important;
+  padding: 10px;
+  border: 2px solid #8b008b;
+}
+
+.hero-image img {
+  border: 2px solid #000;
+  max-width: 200px;
+}
+*/
+
+/* DECORATIVE ELEMENTS DEBUG */
+/*
+.hero-pattern-dots {
+  background: #f0e68c !important;
+  padding: 10px;
+  border: 2px solid #bdb76b;
+}
+
+.hero-pattern-dots img {
+  border: 2px solid #000;
+  max-width: 100px;
+}
+*/
+
+/* FORM DEBUG */
+/*
+.access-form {
+  background: #20b2aa !important;
+  padding: 10px;
+  border: 3px solid #008b8b;
+}
+
+.access-form input {
+  border: 2px solid #ff0000 !important;
+  background: #ffff99 !important;
+  margin: 5px;
+  padding: 5px;
+}
+
+.access-form button {
+  border: 2px solid #ff0000 !important;
+  background: #ff9999 !important;
+  margin: 5px;
+  padding: 5px;
+}
+*/
+
+/* FOOTER DEBUG */
+/*
+footer {
+  background: #ffc0cb !important;
+  padding: 10px;
+  border: 3px solid #ff1493;
+}
+
+.platform-links {
+  background: #e6e6fa !important;
+  padding: 10px;
+  border: 2px solid #9370db;
+}
+
+.platform-links a {
+  border: 1px solid #000;
+  margin: 2px;
+  display: inline-block;
+  padding: 5px;
+  background: rgba(255, 255, 255, 0.5) !important;
+}
+
+.platform-links img {
+  border: 2px solid #000;
+  max-width: 60px;
+}
+*/
+
+/* TYPOGRAPHY DEBUG */
+/*
+h1 {
+  background: rgba(255, 0, 0, 0.3) !important;
+  border: 1px solid #ff0000;
+  margin: 5px 0;
+}
+
+p {
+  background: rgba(0, 255, 0, 0.3) !important;
+  border: 1px solid #00ff00;
+  margin: 5px 0;
+}
+*/
